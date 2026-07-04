@@ -1,0 +1,13 @@
+.project1 {
+    height: 100dvh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+}
+
+.result {
+    color: black;
+    font-size: 20px;
+}
